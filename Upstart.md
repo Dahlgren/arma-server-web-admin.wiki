@@ -1,7 +1,7 @@
 ````
-# arma3-server-management.conf
+# arma-server-web-admin.conf
 
-description "ArmA3 Server Management"
+description "ArmA Server Web Admin"
 
 start on started networking
 stop on runlevel [016]
