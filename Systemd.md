@@ -18,6 +18,6 @@ WandedBy=multi-user.target
 ````
 
 - Enable the service with `systemctl enable arma-server-web-admin`
-- Enable the service with `systemctl disable arma-server-web-admin`
+- Disable the service with `systemctl disable arma-server-web-admin`
 - Start the service with `systemctl start arma-server-web-admin`
 - Stop the service with `systemctl stop arma-server-web-admin`
