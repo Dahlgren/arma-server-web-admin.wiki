@@ -14,7 +14,7 @@ Group=<user group id>
 Environment=NODE_ENV=production
 
 [Install]
-WandedBy=multi-user.target
+WantedBy=multi-user.target
 ````
 
 - Enable the service with `systemctl enable arma-server-web-admin`
